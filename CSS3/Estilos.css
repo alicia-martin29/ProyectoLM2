@@ -1,0 +1,606 @@
+.bodyIndex {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.50), rgba(255, 255, 255, 0.65)),
+        url("../IMG/fondo\ pag\ principal.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    z-index: -1;
+}
+
+.bodyPiscina {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.50), rgba(255, 255, 255, 0.65)),
+        url("../IMG/fondo\ pag\ piscina.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    z-index: -1;
+}
+
+footer,
+header {
+    background-color: rgb(13, 162, 248);
+}
+
+header {
+    background-color: rgb(13, 162, 248);
+    text-align: center;
+    padding: 18px 0;
+    letter-spacing: 4px;
+    border-bottom: 3px solid rgba(255, 255, 255, 0.3);
+}
+
+header h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3rem;
+    color: white;
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    text-shadow: 2px 5px 0px rgb(255, 0, 0);
+}
+
+.IMG_Transparente {
+    opacity: 0.8;
+}
+
+.tipografia{
+    font-family: 'sans-serif', Arial, Helvetica, sans-serif;
+    font-size: small;
+}
+
+
+/* MENÚ DE NAVEGACIÓN */
+.menu-navegacion {
+    width: 100%;
+}
+
+/* Lista principal del menú */
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* Permite que baje si no cabe */
+}
+
+/* Cada opción del menú */
+.menu>li {
+    position: relative;
+}
+
+/* Enlaces del menú en forma de cajas */
+.menu>li>a {
+    display: block;
+    padding: 15px 25px;
+    text-decoration: none;
+    color: white;
+    background-color: #4c78f3;
+    border: 1px solid #747373;
+    min-width: 150px;
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Efecto al pasar el ratón */
+.menu>li>a:hover {
+    background-color:rgb(226, 80, 80);
+    color: white;
+}
+
+/* SUBMENÚ DESPLEGABLE */
+.submenu {
+    list-style: none;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 220px;
+    z-index: 1000;
+}
+
+/* Mostrar submenu al pasar el ratón */
+.desplegable:hover .submenu {
+    display: block;
+}
+
+/* Enlaces del submenú */
+.submenu li a {
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: white;
+    background-color: #6587e6;
+    border: 1px solid #c7c7c7;
+    text-align: left;
+    transition: background-color 0.3s ease;
+}
+
+/*Color del submenu al poner el ratón encima*/
+.submenu li a:hover {
+    background-color: rgb(226, 80, 80);
+}
+
+/*GOOGLE MAPS*/
+.video-mapa {
+    display: flex;
+    justify-content: space-between;
+    /* separa izquierda y derecha */
+    align-items: flex-start;
+    width: 100%;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.video,
+.mapa {
+    text-align: CENTER;
+}
+
+.mapa a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 14px;
+    background-color: rgb(226, 80, 80);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.mapa a:hover {
+    background-color: #cc0000;
+}
+
+.video {
+    width: 50%;
+}
+
+.mapa {
+    width: 40%;
+    text-align: center;
+}
+
+.video iframe,
+.mapa iframe {
+    width: 100%;
+    height: 300px;
+}
+
+.video,
+.mapa {
+    background: rgba(255, 255, 255, 0.732);
+    padding: 5px;
+    border-radius: 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/*TABLAS DE HORARIOS*/
+.tabla-horarios {
+    width: 75%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.732);
+    padding: 5px;
+    border-radius: 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.tabla-horarios th,
+.tabla-horarios td {
+    border: 1px solid #2d324e;
+    padding: 2px;
+    text-align: center;
+}
+
+.tabla-horarios th {
+    background-color: #206ab8;
+    color: rgb(246, 242, 242);
+}
+
+.tabla-horarios tr:nth-child(even) {
+    background-color: #e3e3e4;
+}
+
+.tabla-horarios tr:hover {
+    background-color: rgba(69, 183, 236, 0.479);
+    color: rgb(0, 0, 0);
+}
+
+/* FORMULARIO PROFESIONAL */
+#formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 10px;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.campo-form label {
+    font-weight: bold;
+    font-size: 14px;
+    color: #333;
+}
+
+.campo-form input,
+.campo-form select,
+.campo-form textarea {
+    padding: 10px 12px;
+    font-size: 14px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box;
+    width: 100%;
+    font-family: Arial, sans-serif;
+}
+
+.campo-form input:focus,
+.campo-form select:focus,
+.campo-form textarea:focus {
+    border-color: #4c78f3;
+    box-shadow: 0 0 0 3px rgba(76, 120, 243, 0.2);
+}
+
+.campo-form input.invalido,
+.campo-form select.invalido,
+.campo-form textarea.invalido {
+    border-color: #cc0000;
+    box-shadow: 0 0 0 3px rgba(204, 0, 0, 0.15);
+}
+
+.campo-form input.valido,
+.campo-form select.valido {
+    border-color: #28a745;
+    box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.15);
+}
+
+.error-msg {
+    display: none;
+    font-size: 12px;
+    color: #cc0000;
+    margin-top: 2px;
+}
+
+.error-msg.visible {
+    display: block;
+}
+
+#btn-enviar {
+    background-color: rgb(226, 80, 80);;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#btn-enviar:hover {
+    background-color:#cc0000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/*DIV IZQUIERDA*/
+.div_izquierda {
+    width: fit-content;
+    margin-left: 0%;
+    margin-right: 100%;
+    width: 78%;          /* la tabla ocupa todo el div */
+    border-collapse: collapse;
+
+    /* RESPONSIVE (móvil) */
+    @media screen and (max-width: 768px) {
+        .div_tabla_izquierda {
+            width: 100%;
+            /* ocupa toda la pantalla en móvil */
+        }
+    }
+}
+
+/*DIV DERECHA*/
+.div_derecha {
+    width: fit-content;
+    margin-left: auto;
+    margin-right: 0;width: 78%;          
+    border-collapse: collapse;
+    /* RESPONSIVE (móvil) */
+    @media screen and (max-width: 768px) {
+        .div_tabla_izquierda {
+            width: 100%;
+            /* ocupa toda la pantalla en móvil */
+        }
+    }
+}
+
+
+
+
+/* FOOTER */
+
+.footer_contacto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 10px 0;
+}
+
+.contacto {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.contacto a,
+.contacto span {
+    color: inherit;
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 1;
+}
+
+.contacto a:hover {
+    text-decoration: underline;
+}
+
+/*PARA EL POPUP DE LAS COOKIES*/
+
+.cookie-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.cookie-popup {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+/* Botón X */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #555;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: black;
+}
+
+/* Título */
+.cookie-popup h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+/* Texto */
+.cookie-popup p {
+    color: #333;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* Contenedor de botones */
+.cookie-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+
+/* Botones */
+.cookie-buttons button {
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.accept-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.accept-btn:hover {
+    background-color: #218838;
+}
+
+.reject-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.reject-btn:hover {
+    background-color: #c82333;
+}
+
+
+
+
+
+
+/* =============================================
+    MODO OSCURO — Variables y estilos globales
+   ============================================= */
+
+/* Variables modo claro (por defecto) */
+:root {
+    --bg-color: #ffffff;
+    --text-color: #1a1a1a;
+    --header-bg: rgb(13, 162, 248);
+    --nav-bg: #4c78f3;
+    --nav-hover: rgb(226, 80, 80);
+    --submenu-bg: #6587e6;
+    --footer-bg: rgb(13, 162, 248);
+    --card-bg: rgba(255, 255, 255, 0.732);
+    --table-header-bg: #206ab8;
+    --table-row-even: #e3e3e4;
+    --input-border: #ccc;
+    --input-bg: #ffffff;
+}
+
+/* Variables modo oscuro */
+body.modo-oscuro {
+    --bg-color: #535252;
+    --text-color: #272727;
+    --header-bg: #373791;
+    --nav-bg: #182855;
+    --nav-hover: #c0392b;
+    --submenu-bg: #255794;
+    --footer-bg: #2a2a9c;
+    --card-bg: rgb(59, 91, 179);
+    --table-header-bg: #0f3460;
+    --table-row-even: #5878bd;
+    --input-border: #ffffff;
+    --input-bg: #ffffff;
+}
+
+/* Aplicar variables al body y elementos generales */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+body.modo-oscuro header,
+body.modo-oscuro footer {
+    background-color: var(--header-bg);
+}
+
+body.modo-oscuro .menu > li > a {
+    background-color: var(--nav-bg);
+}
+
+body.modo-oscuro .menu > li > a:hover {
+    background-color: var(--nav-hover);
+}
+
+body.modo-oscuro .submenu li a {
+    background-color: var(--submenu-bg);
+}
+
+body.modo-oscuro .submenu li a:hover {
+    background-color: var(--nav-hover);
+}
+
+body.modo-oscuro .video,
+body.modo-oscuro .mapa,
+body.modo-oscuro .tabla-horarios {
+    background: var(--card-bg);
+}
+
+body.modo-oscuro .tabla-horarios th {
+    background-color: var(--table-header-bg);
+}
+
+body.modo-oscuro .tabla-horarios tr:nth-child(even) {
+    background-color: var(--table-row-even);
+}
+
+body.modo-oscuro input,
+body.modo-oscuro select,
+body.modo-oscuro textarea {
+    background-color: var(--input-bg) !important;
+    border-color: var(--input-border) !important;
+    color: var(--text-color) !important;
+}
+
+body.modo-oscuro .cookie-popup {
+    background: #1e1e2e;
+    color: var(--text-color);
+}
+
+/* =============================================
+    BOTÓN FLOTANTE MODO OSCURO
+   ============================================= */
+
+#btn-modo-oscuro {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    z-index: 9999;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1a1a2e;
+    color: #f5c518;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s ease, background-color 0.4s ease, box-shadow 0.3s ease;
+    /* Animación de entrada */
+    animation: entradaBoton 0.6s ease both;
+}
+
+@keyframes entradaBoton {
+    from {
+        opacity: 0;
+        transform: scale(0.4) rotate(-180deg);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+#btn-modo-oscuro:hover {
+    transform: scale(1.12) rotate(15deg);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+}
+
+#btn-modo-oscuro:active {
+    transform: scale(0.92);
+}
+
+/* Animación al cambiar de icono (giro) */
+#btn-modo-oscuro.girando {
+    animation: girarCambio 0.4s ease;
+}
+
+@keyframes girarCambio {
+    0%   { transform: scale(1) rotate(0deg); }
+    50%  { transform: scale(0.75) rotate(180deg); }
+    100% { transform: scale(1) rotate(360deg); }
+}
+
+/* Modo oscuro: el botón se adapta */
+body.modo-oscuro #btn-modo-oscuro {
+    background-color: #f0e68c;
+    color: #1a1a2e;
+    box-shadow: 0 4px 15px rgba(240, 230, 140, 0.4);
+}

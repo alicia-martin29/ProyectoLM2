@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS3/Estilos.css">
+    <title>Multi_GYM_Alicia.M_Roberto.M</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="icon" href="../IMG/Logo principal.png" type="image/png">
+</head>
+
+<div class="bodyIndex">
+    <header>
+        <h1>Multi GYM</h1>
+    </header>
+
+    <nav class="menu-navegacion">
+        <ul class="menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Piscina.html">Piscina</a></li>
+            <li><a href="Gym.html">GYM</a></li>
+            <!-- Enlace de descarga -->
+            <li>
+                <a href="../Documentos/Inscripcion.pdf" download>Inscripción</a>
+            </li>
+
+            <!-- Menú desplegable -->
+            <li class="desplegable">
+                <a href="#">Artes Marciales</a>
+                <ul class="submenu">
+                    <li><a href="Boxeo.html">Boxeo</a></li>
+                    <li><a href="Jitsu.html">Jiu-jitsu brasileño</a></li>
+                </ul>
+            </li>
+            <li><a href="Competiciones.html">Competiciones</a></li>
+            <li><a href="Fisio.html">Fisioterapia</a></li>
+        </ul>
+    </nav>
+
+    <br>
+    <div class="video-mapa">
+        <div>
+            <p style="font-size: larger;"><b>Video de nuestras instalaciones</b></p>
+            <iframe width="500" height="300" src="https://www.youtube.com/embed/1jL99Btp00o?si=VRxSq02uLrSxFHPx"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="mapa">
+            <p style="font-size: larger;"><b>Donde puedes encontrarnos</b></p>
+            <!-- MAPA -->
+            <iframe src="https://www.google.com/maps?q=IES+Luis+Braille+Coslada&output=embed" width="300" height="200"
+                style="border:0;" loading="lazy">
+            </iframe>
+            <!-- Enlace a Google Maps -->
+            <a href="https://www.google.com/maps/place/IES+Luis+Braille+Coslada/" target="_blank">Ver en Google Maps</a>
+        </div>
+    </div>
+
+
+    <div id="formulario-contacto-wrapper" class="mapa" style="margin: 30px auto; width: fit-content; max-width: 600px;">
+    <h2>Contacta con nosotros</h2>
+    <div id="formulario-contacto">
+
+        <div class="campo-form">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" placeholder="Tu nombre completo" autocomplete="off">
+            <span class="error-msg" id="error-nombre">⚠ Por favor, introduce tu nombre completo.</span>
+        </div>
+
+        <div class="campo-form">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" placeholder="ejemplo@correo.com" autocomplete="off">
+            <span class="error-msg" id="error-email">⚠ Por favor, introduce un correo electrónico válido.</span>
+        </div>
+
+        <div class="campo-form">
+            <label for="actividad">Actividad de interés</label>
+            <select id="actividad">
+                <option value="">-- Selecciona una actividad --</option>
+                <option value="Piscina / Aquagym">Piscina / Aquagym</option>
+                <option value="Gimnasio">Gimnasio</option>
+                <option value="Boxeo">Boxeo</option>
+                <option value="Muay Thai">Muay Thai</option>
+                <option value="Jiu-jitsu brasileño">Jiu-jitsu brasileño</option>
+                <option value="Fisioterapia">Fisioterapia</option>
+                <option value="Competiciones">Competiciones</option>
+            </select>
+            <span class="error-msg" id="error-actividad">⚠ Por favor, selecciona una actividad.</span>
+        </div>
+
+        <div class="campo-form">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" rows="5" placeholder="Selecciona una actividad para generar el mensaje automáticamente..."></textarea>
+            <span class="error-msg" id="error-mensaje">⚠ Por favor, escribe un mensaje antes de enviar.</span>
+        </div>
+
+        <button id="btn-enviar" onclick="enviarFormulario()">Enviar consulta</button>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer>
+        <div class="footer_contacto">
+
+            <div class="contacto">
+                <img width="40" height="40" src="https://img.icons8.com/fluency/48/instagram-new.png" alt="instagram" />
+                <a href="https://www.instagram.com/multi_GYM_AR" target="_blank">@multi_GYM_AR</a>
+            </div>
+
+            <div class="contacto">
+                <img width="30" height="30" src="https://img.icons8.com/ios/50/ringer-volume.png" alt="telefono" />
+                <span>+34 698 117 654</span>
+            </div>
+
+        </div>
+    </footer>
+
+
+
+    <!-- Fondo oscurecido -->
+    <div id="cookieOverlay" class="cookie-overlay"></div>
+
+    <!-- Popup de cookies -->
+    <div id="cookiePopup" class="cookie-popup">
+
+        <!-- Botón X -->
+        <span class="close-btn" onclick="cerrarPopup()">&times;</span>
+
+        <h2>Uso de cookies</h2>
+
+        <p>
+            Utilizamos cookies para mejorar tu experiencia de navegación,
+            analizar el tráfico y personalizar el contenido. Puedes aceptar
+            o rechazar el uso de cookies.
+        </p>
+
+        <div class="cookie-buttons">
+            <button class="accept-btn" onclick="aceptarCookies()">Aceptar</button>
+            <button class="reject-btn" onclick="rechazarCookies()">Rechazar</button>
+        </div>
+    </div>
+
+    <button id="btn-modo-oscuro" onclick="toggleModoOscuro()" title="Cambiar a modo oscuro">🌙</button>
+    <script src="../JavaScript/Script.js"></script>
+    </body>
+
+</html>
