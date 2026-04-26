@@ -1,62 +1,131 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../CSS3/Estilos.css">
-    <link rel="icon" href="../IMG/Logo principal.png" type="image/png">
+
     <title>Boxeo</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../CSS3/Estilos.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="../IMG/logo-principal.png" type="image/png">
 </head>
 
 <body>
+
     <header>
         <h1>Multi GYM Boxeo</h1>
     </header>
+
     <nav class="menu-navegacion">
         <ul class="menu">
             <li><a href="index.html">Home</a></li>
             <li><a href="Piscina.html">Piscina</a></li>
             <li><a href="Gym.html">GYM</a></li>
-            <!-- Enlace de descarga -->
+
             <li>
                 <a href="../Documentos/Inscripcion.pdf" download>Inscripción</a>
             </li>
 
-            <!-- Menú desplegable -->
             <li class="desplegable">
                 <a href="#">Artes Marciales</a>
                 <ul class="submenu">
-                    <li><a href="Jitsu.html">Jiu-jitsu brasileño</a></li>
+                    <li><a href="Competiciones.html">Competiciones</a></li>
                 </ul>
             </li>
-            <li><a href="Competiciones.html">Competiciones</a></li>
-            <li><a href="Fisio.html">Fisioterapia</a></li>
-            <li><a href="Index.html#formulario-contacto-wrapper">Solicitar información</a></li>
+
+            <li>
+                <a href="Index.html#formulario-contacto-wrapper">
+                    Solicitar información
+                </a>
+            </li>
         </ul>
     </nav>
 
+    <!-- CABECERA -->
+    <section id="cabecera-boxeo">
+        <div>
+            <img src="logo.png" alt="Logo MultiGym"
+                onerror="this.style.display='none'; document.getElementById('logoPlaceholder').style.display='flex'">
 
+            <span id="logoPlaceholder">🥊</span>
 
+            <h2>MULTI <span>GYM</span></h2>
+        </div>
 
+        <p>Competiciones de Boxeo 2026</p>
+    </section>
+
+    <main>
+
+        <h2>Próximas Competiciones</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Fecha</th>
+                    <th>Modalidad</th>
+                    <th>Deportista</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>14/05/2026</td>
+                    <td>Boxeo</td>
+                    <td>Andrés <span>"El Puma"</span></td>
+                </tr>
+
+                <tr>
+                    <td>14/05/2026</td>
+                    <td>Boxeo</td>
+                    <td>Jesús <span>"El Potro"</span></td>
+                </tr>
+
+                <tr>
+                    <td>17/06/2026</td>
+                    <td>Boxeo</td>
+                    <td>Aaron <span>"El Calvo"</span></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <a href="Boxeo.html">← Volver al inicio</a>
+
+    </main>
+
+    <!-- FOOTER -->
     <footer>
         <div class="footer_contacto">
 
             <div class="contacto">
-                <img width="40" height="40" src="https://img.icons8.com/fluency/48/instagram-new.png" alt="instagram" />
-                <a href="https://www.instagram.com/multi_GYM_AR" target="_blank">@multi_GYM_AR</a>
+                <img width="40" height="40" src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Instagram">
+
+                <a href="https://www.instagram.com/multi_GYM_AR" target="_blank" rel="noopener noreferrer">
+                    @multi_GYM_AR
+                </a>
             </div>
 
             <div class="contacto">
-                <img width="30" height="30" src="https://img.icons8.com/ios/50/ringer-volume.png" alt="telefono" />
-                <p>+34 698 117 654</p>
+                <img width="30" height="30" src="https://img.icons8.com/ios/50/ringer-volume.png" alt="Teléfono">
+
+                <span>+34 698 117 654</span>
             </div>
 
         </div>
     </footer>
 
-    <button id="btn-modo-oscuro" onclick="toggleModoOscuro()" title="Cambiar a modo oscuro">🌙</button>
+    <!-- Botón modo oscuro -->
+    <button id="btn-modo-oscuro" onclick="toggleModoOscuro()" title="Cambiar a modo oscuro">
+        🌙
+    </button>
+
+    <!-- JS -->
     <script src="../JavaScript/Script.js"></script>
+
 </body>
 
 </html>

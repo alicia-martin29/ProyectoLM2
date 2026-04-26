@@ -51,7 +51,7 @@ header h1 {
     opacity: 0.8;
 }
 
-.tipografia{
+.tipografia {
     font-family: 'sans-serif', Arial, Helvetica, sans-serif;
     font-size: small;
 }
@@ -91,7 +91,7 @@ header h1 {
 
 /* Efecto al pasar el ratón */
 .menu>li>a:hover {
-    background-color:rgb(226, 80, 80);
+    background-color: rgb(226, 80, 80);
     color: white;
 }
 
@@ -279,7 +279,8 @@ header h1 {
 }
 
 #btn-enviar {
-    background-color: rgb(226, 80, 80);;
+    background-color: rgb(226, 80, 80);
+    ;
     color: white;
     border: none;
     padding: 12px 20px;
@@ -290,46 +291,62 @@ header h1 {
 }
 
 #btn-enviar:hover {
-    background-color:#cc0000;
+    background-color: #cc0000;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
 }
 
 /*DIV IZQUIERDA*/
+
 .div_izquierda {
-    width: fit-content;
-    margin-left: 0%;
-    margin-right: 100%;
-    width: 78%;          /* la tabla ocupa todo el div */
-    border-collapse: collapse;
-
-    /* RESPONSIVE (móvil) */
-    @media screen and (max-width: 768px) {
-        .div_tabla_izquierda {
-            width: 100%;
-            /* ocupa toda la pantalla en móvil */
-        }
-    }
+    width: 78%;
+    /* ancho del bloque */
+    margin-left: 0;
+    /* pegado a la izquierda */
+    margin-right: auto;
+    /* evita que se desplace */
 }
 
-/*DIV DERECHA*/
+/* =========================
+    DIV DERECHA
+   ========================= */
 .div_derecha {
-    width: fit-content;
+    width: 78%;
+    /* mismo tamaño */
     margin-left: auto;
-    margin-right: 0;width: 78%;          
-    border-collapse: collapse;
-    /* RESPONSIVE (móvil) */
-    @media screen and (max-width: 768px) {
-        .div_tabla_izquierda {
-            width: 100%;
-            /* ocupa toda la pantalla en móvil */
-        }
-    }
+    /* lo empuja a la derecha */
+    margin-right: 0;
 }
 
+/* =========================
+    RESPONSIVE (MÓVIL)
+   ========================= */
+@media screen and (max-width: 768px) {
 
+    .div_izquierda,
+    .div_derecha {
+        width: 100%;
+        /* ocupan toda la pantalla */
+        margin-left: 0;
+        margin-right: 0;
+    }
 
+}
 
-/* FOOTER */
+/* DIV DERECHA */
+.div_derecha {
+    width: 78%;
+    margin-left: auto;  /* lo coloca a la derecha */
+    margin-right: 0;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+    .div_derecha {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
 
 .footer_contacto {
     display: flex;
@@ -498,11 +515,11 @@ body.modo-oscuro footer {
     background-color: var(--header-bg);
 }
 
-body.modo-oscuro .menu > li > a {
+body.modo-oscuro .menu>li>a {
     background-color: var(--nav-bg);
 }
 
-body.modo-oscuro .menu > li > a:hover {
+body.modo-oscuro .menu>li>a:hover {
     background-color: var(--nav-hover);
 }
 
@@ -572,6 +589,7 @@ body.modo-oscuro .cookie-popup {
         opacity: 0;
         transform: scale(0.4) rotate(-180deg);
     }
+
     to {
         opacity: 1;
         transform: scale(1) rotate(0deg);
@@ -593,9 +611,17 @@ body.modo-oscuro .cookie-popup {
 }
 
 @keyframes girarCambio {
-    0%   { transform: scale(1) rotate(0deg); }
-    50%  { transform: scale(0.75) rotate(180deg); }
-    100% { transform: scale(1) rotate(360deg); }
+    0% {
+        transform: scale(1) rotate(0deg);
+    }
+
+    50% {
+        transform: scale(0.75) rotate(180deg);
+    }
+
+    100% {
+        transform: scale(1) rotate(360deg);
+    }
 }
 
 /* Modo oscuro: el botón se adapta */
@@ -603,4 +629,20 @@ body.modo-oscuro #btn-modo-oscuro {
     background-color: #f0e68c;
     color: #1a1a2e;
     box-shadow: 0 4px 15px rgba(240, 230, 140, 0.4);
+}
+
+#bodyCompeticiones {
+    background-repeat: no-repeat;
+
+    width: 100%;
+    height: 100%;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.50), rgba(255, 255, 255, 0.65)),
+        url("../IMG/ringbox2.jpg");
+}
+
+#HCompeticion {
+    background-color: #111111;
+    border-bottom: 4px solid #e63329;
+    padding: 20px 40px;
 }

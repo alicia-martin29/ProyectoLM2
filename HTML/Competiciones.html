@@ -1,61 +1,140 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../CSS3/Estilos.css">
-    <link rel="icon" href="../IMG/Logo principal.png" type="image/png">
+
     <title>Competiciones</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../CSS3/Estilos.css">
+
+    <!-- Favicon -->
+    <link rel="icon" href="../IMG/logo-principal.png" type="image/png">
 </head>
 
-<body>
-    <header>
+<body id="bodyCompeticiones">
+
+    <header id="HCompeticion">
         <h1>Multi GYM Competiciones</h1>
     </header>
+
     <nav class="menu-navegacion">
         <ul class="menu">
             <li><a href="index.html">Home</a></li>
             <li><a href="Piscina.html">Piscina</a></li>
             <li><a href="Gym.html">GYM</a></li>
-            <!-- Enlace de descarga -->
+
             <li>
                 <a href="../Documentos/Inscripcion.pdf" download>Inscripción</a>
             </li>
 
-            <!-- Menú desplegable -->
             <li class="desplegable">
                 <a href="#">Artes Marciales</a>
                 <ul class="submenu">
                     <li><a href="Boxeo.html">Boxeo</a></li>
-                    <li><a href="Jitsu.html">Jiu-jitsu brasileño</a></li>
                 </ul>
             </li>
-            <li><a href="Fisio.html">Fisioterapia</a></li>
-            <li><a href="Index.html#formulario-contacto-wrapper">Solicitar información</a></li>
+
+            <li>
+                <a href="Index.html#formulario-contacto-wrapper">
+                    Solicitar información
+                </a>
+            </li>
         </ul>
     </nav>
+    <h3>
+        <p>Competiciones de Boxeo 2026</p>
+    </h3>
+
+    <main>
+
+        <h2>Próximas Competiciones</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Fecha</th>
+                    <th>Modalidad</th>
+                    <th>Deportista</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>14/05/2026</td>
+                    <td>Boxeo</td>
+                    <td>Andrés <span>"El Puma"</span></td>
+                </tr>
+                <tr>
+                    <td>14/05/2026</td>
+                    <td>Boxeo</td>
+                    <td>Jesús <span>"El Potro"</span></td>
+                </tr>
+                <tr>
+                    <td>17/06/2026</td>
+                    <td>Boxeo</td>
+                    <td>Aaron <span>"El Calvo"</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
 
 
+    <!-- Imagen con mapa -->
+    <img src="../IMG/MapaCrasCompeticiones.jpg" alt="Boxeadores históricos" usemap="#image-map">
 
+    <map name="image-map">
+
+        <area target="_blank" rel="noopener noreferrer" alt="Bernard Hopkins" title="Bernard Hopkins"
+            href="https://es.wikipedia.org/wiki/Bernard_Hopkins" coords="1,1,332,214" shape="rect">
+
+        <area target="_blank" rel="noopener noreferrer" alt="George Foreman" title="George Foreman"
+            href="https://es.wikipedia.org/wiki/George_Foreman" coords="333,2,663,258" shape="rect">
+
+        <area target="_blank" rel="noopener noreferrer" alt="Joe Louis" title="Joe Louis"
+            href="https://es.wikipedia.org/wiki/Joe_Louis" coords="666,2,987,251" shape="rect">
+
+        <area target="_blank" rel="noopener noreferrer" alt="Evander Holyfield" title="Evander Holyfield"
+            href="https://es.wikipedia.org/wiki/Evander_Holyfield" coords="1,214,332,500" shape="rect">
+
+        <area target="_blank" rel="noopener noreferrer" alt="Juan Manuel Márquez" title="Juan Manuel Márquez"
+            href="https://es.wikipedia.org/wiki/Juan_Manuel_M%C3%A1rquez" coords="332,258,658,500" shape="rect">
+
+        <area target="_blank" rel="noopener noreferrer" alt="Manny Pacquiao" title="Manny Pacquiao"
+            href="https://es.wikipedia.org/wiki/Manny_Pacquiao" coords="662,254,987,500" shape="rect">
+
+    </map>
+
+    <!-- Footer -->
     <footer>
         <div class="footer_contacto">
 
             <div class="contacto">
-                <img width="40" height="40" src="https://img.icons8.com/fluency/48/instagram-new.png" alt="instagram" />
-                <a href="https://www.instagram.com/multi_GYM_AR" target="_blank">@multi_GYM_AR</a>
+                <img width="40" height="40" src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Instagram">
+
+                <a href="https://www.instagram.com/multi_GYM_AR" target="_blank" rel="noopener noreferrer">
+                    @multi_GYM_AR
+                </a>
             </div>
 
             <div class="contacto">
-                <img width="30" height="30" src="https://img.icons8.com/ios/50/ringer-volume.png" alt="telefono" />
-                <p>+34 698 117 654</p>
+                <img width="30" height="30" src="https://img.icons8.com/ios/50/ringer-volume.png" alt="Teléfono">
+
+                <span>+34 698 117 654</span>
             </div>
 
         </div>
     </footer>
 
-    <button id="btn-modo-oscuro" onclick="toggleModoOscuro()" title="Cambiar a modo oscuro">🌙</button>
+    <!-- Botón modo oscuro -->
+    <button id="btn-modo-oscuro" onclick="toggleModoOscuro()" title="Cambiar a modo oscuro">
+        🌙
+    </button>
+
+    <!-- JS -->
     <script src="../JavaScript/Script.js"></script>
+
 </body>
 
 </html>
